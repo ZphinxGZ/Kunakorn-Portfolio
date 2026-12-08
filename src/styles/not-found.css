@@ -1,0 +1,18 @@
+@import "./fonts.css";
+@import "./tokens.css";
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 1rem/1.6 var(--sans);
+}
+
+main { width: min(30rem, 82vw); }
+h1 { margin: .4em 0; font: var(--heading-weight) clamp(2rem, 8vw, 3.8rem)/1.2 var(--heading); }
+p { color: var(--muted); }
+a { color: var(--accent); display: inline-block; padding-block: .75rem; font-weight: 600; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }

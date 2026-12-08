@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="%BASE_URL%favicon.png" type="image/png">
+  <link rel="stylesheet" href="/src/styles/not-found.css">
+  <title>Page not found | Au.dev</title>
+</head>
+<body>
+  <main>
+    <p>404 · Au.dev</p>
+    <h1>Page not found</h1>
+    <p id="description">This address does not point to a portfolio page.</p>
+    <a href="%BASE_URL%">Back to home</a>
+  </main>
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('au-theme');
+      if (localStorage.getItem('au-lang') === 'th') {
+        document.documentElement.lang = 'th';
+        document.title = 'ไม่พบหน้าที่ต้องการ | Au.dev';
+        document.querySelector('h1').textContent = 'ไม่พบหน้าที่ต้องการ';
+        document.querySelector('#description').textContent = 'ที่อยู่นี้ไม่ตรงกับหน้าในพอร์ตโฟลิโอ';
+        document.querySelector('a').textContent = 'กลับหน้าหลัก';
+      }
+    } catch {}
+  </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+:root {
+  color-scheme: dark;
+  --bg: #09090b;
+  --surface-raised: #111115;
+  --surface: #18181b;
+  --stroke: #27272a;
+  --text: #fafafa;
+  --muted: #a1a1aa;
+  --primary: #8b5cf6;
+  --accent: #a78bfa;
+  --green: #22c55e;
+  --accent-rich: #6d28d9;
+  --button-hover: #5b21b6;
+  --stroke-accent: color-mix(in srgb, var(--primary) 35%, var(--stroke));
+  --subtle: color-mix(in srgb, var(--primary) 12%, var(--surface));
+  --tag: var(--surface-raised);
+  --green-bg: color-mix(in srgb, var(--green) 6%, var(--surface-raised));
+  --green-border: color-mix(in srgb, var(--green) 30%, var(--stroke));
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --mono: "JetBrains Mono Variable", monospace;
+  --thai: "IBM Plex Sans Thai", system-ui, sans-serif;
+  --sans: "Inter Variable", var(--thai);
+  --heading: "Space Grotesk Variable", var(--thai);
+  --heading-weight: 700;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #fafafa;
+  --surface-raised: #f4f4f5;
+  --surface: #ffffff;
+  --stroke: #e4e4e7;
+  --text: #18181b;
+  --muted: #52525b;
+  --primary: #6d28d9;
+  --accent: #7c3aed;
+  --green: #15803d;
+}
+
+:lang(th) {
+  --sans: var(--thai);
+  --heading: var(--thai);
+  --heading-weight: 600;
+}
