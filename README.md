@@ -44,8 +44,8 @@ The project thumbnails are illustrations. Each case study links to the GitHub so
 
 ## Deploy to GitHub Pages
 
-The workflow in .github/workflows/pages.yml builds and publishes the site on pushes to main. Under Settings → Pages, select GitHub Actions as the source.
+The live site publishes the prebuilt static files on the gh-pages branch. Source code is on main.
 
 Production URL: https://zphinxgz.github.io/Kunakoen-Portfolio/
 
-To reproduce the Pages build locally, set SITE_URL to that full URL (including the repository path), then run npm run build and npm run preview.
+To publish an update, set SITE_URL to the full URL above, including the repository path, and run npm run build. Update the gh-pages branch with the contents of dist/ and retain its .nojekyll file. An optional manually triggered Actions workflow is available if the Pages source is switched to GitHub Actions.
