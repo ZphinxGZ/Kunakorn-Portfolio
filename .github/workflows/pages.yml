@@ -22,7 +22,7 @@ jobs:
       - run: npm run lint
       - run: npm run build
         env:
-          SITE_URL: https://zphinxgz.github.io/Kunakoen-Portfolio/
+          SITE_URL: https://zphinxgz.github.io/Kunakorn-Portfolio/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist

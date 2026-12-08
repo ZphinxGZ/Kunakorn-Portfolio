@@ -46,6 +46,6 @@ The project thumbnails are illustrations. Each case study links to the GitHub so
 
 The live site publishes the prebuilt static files on the gh-pages branch. Source code is on main.
 
-Production URL: https://zphinxgz.github.io/Kunakoen-Portfolio/
+Production URL: https://zphinxgz.github.io/Kunakorn-Portfolio/
 
 To publish an update, set SITE_URL to the full URL above, including the repository path, and run npm run build. Update the gh-pages branch with the contents of dist/ and retain its .nojekyll file. An optional manually triggered Actions workflow is available if the Pages source is switched to GitHub Actions.
